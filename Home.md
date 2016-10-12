@@ -1,5 +1,5 @@
 ## No to zaczynamy.
-Pierwszym poważnym wyzwaniem, okazał się wybór środowiska. Mimo pierwotnej deklaracji na inną opcję, ostateczny wybór padł na klasykę w gronie czyli Java + Hibernate. Zmiana środowiska podyktowana jest chęcią dobrego poznania tego bardzo popularnego języka programowania i dostępnych dla niego narzędzi.
+Pierwszym poważnym wyzwaniem w ramach projektu, okazał się wybór środowiska. Mimo pierwotnej deklaracji na inną opcję, ostateczny wybór padł na klasykę w gronie czyli Java + Hibernate. Zmiana środowiska podyktowana jest chęcią dobrego poznania tego bardzo popularnego języka programowania i dostępnych dla niego narzędzi.
 
 Dodatkowym utrudnieniem, są oczekiwania społeczne, aby używać systemu bazującego na Linux.
 Wybór padł na dystrybucję: CentOS - ze względu na wykorzystanie tej platformy w projektach komercyjnych, w które jestem zaangażowany, a nigdy nie miałem czasu\potrzeby\chęci na poznanie bliżej środowiska.
